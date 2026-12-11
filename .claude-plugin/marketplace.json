@@ -59,7 +59,7 @@
     },
     {
       "name": "core",
-      "version": "17.81.2",
+      "version": "17.82.0",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/baleen37/skills.git",
@@ -68,11 +68,20 @@
     },
     {
       "name": "wiki",
-      "version": "17.81.2",
+      "version": "17.82.0",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/baleen37/skills.git",
         "path": "plugins/wiki"
+      }
+    },
+    {
+      "name": "work-wiki",
+      "version": "17.82.0",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/baleen37/skills.git",
+        "path": "plugins/work-wiki"
       }
     }
   ]
